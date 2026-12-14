@@ -1,4 +1,4 @@
 Hello Git
 This is my first Git experiment.
 Experiment 2 - GitHub synchronization
-This is my first feature branch.
+This is my first feature branch
