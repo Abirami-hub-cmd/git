@@ -1,2 +1,3 @@
 Hello Git
 This is my first Git experiment.
+Experiment 2 - GitHub synchronization
